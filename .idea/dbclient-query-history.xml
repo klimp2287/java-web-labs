@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DbClientQueryHistory">
+    <option name="consoles">
+      <list>
+        <ConsoleHistory>
+          <option name="consoleKey" value="$APPLICATION_CONFIG_DIR$/dbclient.consoles/2c43ddef-6967-4f2a-b398-9244dce004ce/labdb/console_1.sql" />
+          <option name="entries">
+            <list>
+              <HistoryEntryRecord>
+                <option name="connectionName" value="weblab1" />
+                <option name="databaseName" value="postgres" />
+                <option name="epochMillis" value="1795619236025" />
+                <option name="executionTimeMs" value="2" />
+                <option name="sql" value="SELECT 1" />
+                <option name="id" value="5614f30f-7b30-442c-a741-96560f6e062c" />
+              </HistoryEntryRecord>
+            </list>
+          </option>
+        </ConsoleHistory>
+      </list>
+    </option>
+  </component>
+</project>

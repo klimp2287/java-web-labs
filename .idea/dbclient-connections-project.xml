@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DbClientProjectConnectionStore">
+    <option name="connections">
+      <list>
+        <ConnectionEntry>
+          <option name="createdAt" value="1795619063579" />
+          <option name="ssh">
+            <SshConfig />
+          </option>
+          <option name="ssl">
+            <SslConfig />
+          </option>
+          <option name="id" value="2c43ddef-6967-4f2a-b398-9244dce004ce" />
+          <option name="name" value="weblab1" />
+          <option name="databaseId" value="postgres" />
+          <option name="port" value="5433" />
+          <option name="username" value="labuser" />
+          <option name="database" value="labdb" />
+        </ConnectionEntry>
+      </list>
+    </option>
+  </component>
+</project>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DbClientConnectionScopeFilter">
+    <option name="entries">
+      <list>
+        <ConnectionScopeStateEntry>
+          <option name="connectionId" value="2c43ddef-6967-4f2a-b398-9244dce004ce" />
+          <option name="perDatabaseSchemas">
+            <list>
+              <DatabaseSchemaListing>
+                <option name="database" value="labdb" />
+                <option name="visibleSchemas">
+                  <list>
+                    <option value="public" />
+                  </list>
+                </option>
+              </DatabaseSchemaListing>
+            </list>
+          </option>
+          <option name="visibleDatabases">
+            <list>
+              <option value="labdb" />
+            </list>
+          </option>
+        </ConnectionScopeStateEntry>
+      </list>
+    </option>
+  </component>
+</project>

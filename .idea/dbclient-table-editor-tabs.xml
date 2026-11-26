@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DbClientTableEditorTabs">
+    <option name="tabs">
+      <list>
+        <Entry>
+          <option name="connectionId" value="2c43ddef-6967-4f2a-b398-9244dce004ce" />
+          <option name="connectionName" value="weblab1" />
+          <option name="databaseId" value="postgres" />
+          <option name="databaseName" value="labdb" />
+          <option name="schemaName" value="public" />
+          <option name="tableName" value="books" />
+        </Entry>
+        <Entry>
+          <option name="connectionId" value="2c43ddef-6967-4f2a-b398-9244dce004ce" />
+          <option name="connectionName" value="weblab1" />
+          <option name="databaseId" value="postgres" />
+          <option name="databaseName" value="labdb" />
+          <option name="schemaName" value="public" />
+          <option name="tableName" value="authors" />
+        </Entry>
+      </list>
+    </option>
+  </component>
+</project>
